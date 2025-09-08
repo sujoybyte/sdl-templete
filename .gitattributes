@@ -1,0 +1,10 @@
+# C++ specific files for linguist analysis
+*.cpp linguist-language=C++
+*.hpp linguist-language=C++
+
+# Exclude files from linguist analysis
+*.o linguist-vendored
+*.a linguist-vendored
+*.so linguist-vendored
+*.dll linguist-vendored
+*.exe linguist-vendored

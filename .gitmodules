@@ -1,0 +1,12 @@
+[submodule "lib/external/SDL"]
+	path = lib/external/SDL
+	url = https://github.com/libsdl-org/SDL.git
+	branch = main
+[submodule "lib/external/SDL_image"]
+	path = lib/external/SDL_image
+	url = https://github.com/libsdl-org/SDL_image.git
+	branch = main
+[submodule "lib/external/SDL_ttf"]
+	path = lib/external/SDL_ttf
+	url = https://github.com/libsdl-org/SDL_ttf.git
+	branch = main
